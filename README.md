@@ -96,31 +96,20 @@ flowchart LR
 - Lower speed with smarter control often beats high speed with aggressive control.
 - Double-check wiring **before** powering the circuit to protect components.
 
-## 📊 Results
-
-<!-- TODO: fill with your real numbers, or delete this section if you don't have any yet -->
-- Track tested: **[describe your track]**
-- Lap time: **[X] seconds**
 
 ## 🛣 Roadmap
 
-- [x] Build and wire the circuit
-- [x] Basic line following
-- [ ] **PID control** for smooth, fast tracking
-- [ ] 5-sensor array for sharper curves and intersections
-- [ ] Speed measurement with encoders
-
-## 🚀 Run it yourself
-
-1. Wire the robot as shown above.
-2. Open `line_follower.ino` in the Arduino IDE and select **Arduino Uno**.
-3. If the robot reacts the opposite way, swap `black` and `white` in the code.
-4. Upload, place the robot on a black line (about 2 to 3 cm wide) and power the motors.
+- [x] Design, assemble and wire the robot
+- [x] Debug hardware issues and get basic line following working
+- [ ] **PID controller** for smooth and fast tracking
+- [ ] 5-sensor IR array for sharper curves and intersections
+- [ ] Wheel encoders for speed measurement
+- [ ] 🏆 **Win a line following competition**
 
 ## 👤 Author
 
 **Ouelaa Mohamed Said**, electronics student, passionate about robotics.
-[LinkedIn](#) · [GitHub](https://github.com/ouelaamohamed1-lab)
+[LinkedIn](https://www.linkedin.com/in/ouelaa-mohamed-said-9b0317425/) · [GitHub](https://github.com/ouelaamohamed1-lab)
 
 ---
 
