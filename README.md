@@ -2,7 +2,7 @@
 
 # 🤖 Line Follower Robot
 
-**A 3-sensor autonomous robot that tracks a black line using Arduino, IR sensors and PWM motor control.**
+**An autonomous robot that tracks a black line using Arduino, IR sensors and PWM motor control.**
 
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino&logoColor=white)
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-blue)
@@ -20,8 +20,7 @@
 
 ## 🎯 Goal
 
-Build a robot from scratch that can follow a line **smoothly and reliably**, and understand every layer of it: sensors, motor driver, control logic and tuning. This is my first electronics project, built step by step: simulation first, then hardware, then optimization.
-
+Build a robot from scratch that can follow a line **smoothly and reliably**, and understand every layer of it: sensors, motor driver, control logic and tuning.
 ## ✨ Features
 
 - **3-sensor detection** (left / middle / right) for fast error detection
