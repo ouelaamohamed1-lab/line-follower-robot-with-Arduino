@@ -3,7 +3,7 @@
 
 # 🤖 Line Follower Robot
 
-**A 3-sensor autonomous robot that tracks a black line using Arduino, IR sensors and PWM motor control.**
+**An autonomous robot that tracks a black line using Arduino, IR sensors and PWM motor control.**
 
 ![Arduino](https://img.shields.io/badge/Arduino-Uno-00979D?logo=arduino&logoColor=white)
 ![C++](https://img.shields.io/badge/Language-C%2B%2B-blue)
