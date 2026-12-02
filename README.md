@@ -11,7 +11,7 @@
 ![Sensors](https://img.shields.io/badge/Sensors-3x%20IR-red)
 
 <!-- TODO: replace with your best photo or a GIF of the robot running -->
-<img src="images/robot.jpg" width="600" alt="Line follower robot">
+<img src="photo_2026-12-03_00-12-05.jpg" width="600" alt="Line follower robot">
 
 [▶ Watch the demo](#) · [Wiring](#-wiring) · [How it works](#-how-it-works) · [Roadmap](#-roadmap)
 
