@@ -83,15 +83,21 @@ flowchart LR
 
 ## 🐞 Problems I faced and how I solved them
 
-> This is the most important section: it shows how I think, not only what I built.
+> Building the robot taught me more through debugging than through the original design. These are the main issues and how I resolved them.
 
-| Problem | Cause | Fix |
-|---|---|---|
-| Robot ignored the line | Sensor polarity was reversed (HIGH on black, not LOW) | Tested sensors with the Serial Monitor, then swapped `black` / `white` |
-| Strong oscillation (zig-zag) | One wheel stopped completely on every correction, so the robot overshot | Gentle corrections with `SoftTurn`, lower `BaseSpeed` |
-| Robot stopped when it left the line | No recovery logic | Added `lastDir` memory to turn back toward the line |
-| <!-- TODO: add your own problem --> | | |
+| # | Problem | Diagnosis | Solution |
+|:-:|---|---|---|
+| 1 | **Sensors returned no detection** | Incorrect wiring between the IR modules and the Arduino | Rechecked every connection against the schematic and tested each sensor separately with the Serial Monitor |
+| 2 | **Damaged IR sensors** | The original sensor modules were burnt and no longer gave valid readings | Replaced them with new modules and verified the connections before powering the circuit again |
+| 3 | **Code not working as expected** | Logic and sensor-polarity issues that only appeared on the real hardware | Debugged step by step over several iterations: tested sensors alone, then motors alone, then the full logic |
+| 4 | **Left wheel not moving** | The left motor was running, but its motion was not reaching the wheel (a mechanical transmission fault, not an electrical one) | Isolated the problem by testing the motor without load, then fixed the connection between the motor and the wheel |
+| 5 | **Unstable movement (zig-zag)** | Harsh corrections made the robot overshoot the line on every turn | Rewrote the steering logic for gradual corrections and lowered the base speed to give the sensors time to react |
 
+### 💡 Key lessons
+- Test each subsystem **separately** (sensors, motors, mechanics) before testing the whole robot.
+- A working motor does not guarantee a moving wheel: always check the **mechanical** side too.
+- Lower speed with smarter control often beats high speed with aggressive control.
+- Double-check wiring **before** powering the circuit to protect components.
 ## 📊 Results
 
 <!-- TODO: fill with your real numbers, for example: -->
@@ -120,7 +126,7 @@ flowchart LR
 ## 👤 Author
 
 **Ouelaa Mohamed Said**, electronics student, passionate about robotics.
-[LinkedIn](#) · [GitHub](#)
+[LinkedIn](https://www.linkedin.com/in/ouelaa-mohamed-said-9b0317425/) · [GitHub](https://github.com/ouelaamohamed1-lab)
 
 ---
 
